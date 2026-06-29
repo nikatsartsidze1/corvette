@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevrolet Corvette C8 | The Legend Redefined</title>
+    <meta name="description"
+        content="Explore the Chevrolet Corvette C8 — a masterpiece of power, precision, and passion. Book your test drive today.">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style/style.css">
+
+</head>
+
+<body>
+
+    <header id="main-header">
+        <div class="logo">
+            <h2>CHEVROLET <span class="logo-divider">|</span> CORVETTE</h2>
+        </div>
+        <div class="burger-menu" id="burger-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav id="nav-menu" class="nav-hidden">
+            <ul>
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#c2-stingray">HISTORY</a></li>
+                <li><a href="#engine-specs">SPECS</a></li>
+                <li><a href="#hero-3d">3D MODEL</a></li>
+                <li><a href="#weather-api">TRACK</a></li>
+                <li><a href="#test-drive">TEST DRIVE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-bg">
+                <img src="./images/corvette-hero.png" alt="Chevrolet Corvette C8 in dramatic studio lighting"
+                    id="hero-car-image">
+                <div class="hero-spotlight"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">THE LEGEND. <span>REDEFINED.</span></h1>
+                <p class="hero-subtitle">CORVETTE C8. POWER, PRECISION, AND PASSION.</p>
+            </div>
+        </section>
+
+
+
+        <!-- C2 Stingray Section -->
+        <section id="c2-stingray">
+            <div class="c2-container">
+                <img src="./images/c2 stingray.png" alt="C2 Stingray 1963">
+                <div class="c2-text">
+                    <h2>C2 STINGRAY</h2>
+                    <p>EST. 1963</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engine & Specs Section -->
+        <section id="engine-specs">
+            <div class="engine-top">
+                <div class="engine-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="./video/engine.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="engine-data">
+                    <h2>Technical Specifications</h2>
+                    <div class="engine-description">
+                        <p>A symbol of American power. Under the hood of the C7 beats the legendary fifth-generation Small Block V8 engine. It is a masterpiece of naturally aspirated engineering, combining classic power with modern technology.</p>
+                    </div>
+                    <div class="spec-list">
+                        <div class="spec-row">
+                            <span class="spec-label">Engine Type</span>
+                            <span class="spec-value">6.2L V8 (LT1)</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label">Displacement</span>
+                            <span class="spec-value">6,162 cc</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label">Max Power</span>
+                            <span class="spec-value">460 HP</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label">Torque</span>
+                            <span class="spec-value">630 Nm</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label">Acceleration (0-100 km/h)</span>
+                            <span class="spec-value">3.7 seconds</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label">Compression Ratio</span>
+                            <span class="spec-value">11.5:1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Showcase Section -->
+        <section id="hero-3d">
+            <div class="text-overlay">
+                <h1>Corvette <span>C2 Stingray</span></h1>
+                <p>Click and drag to explore the 3D model from every angle.</p>
+            </div>
+            <canvas id="corvette-3d-canvas"></canvas>
+        </section>
+
+
+        <section id="weather-api">
+            <div class="weather-container">
+                <h2>Track Conditions</h2>
+                <p>Real-time telemetry and weather data for your local circuit.</p>
+                <div id="weather-data">
+                    <p class="placeholder-text">Loading track data...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="test-drive">
+            <div class="form-container">
+                <h2>Book a Test Drive</h2>
+                <form id="booking-form">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com">
+                    </div>
+                    <div class="input-group password-group">
+                        <label for="password">Security Code</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="password" name="password" placeholder="********">
+                            <button type="button" id="toggle-password"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">Confirm Booking</button>
+                    <p id="form-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Corvette Noir. Built with Three.js.</p>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner hidden">
+        <p>We use cookies and 3D graphics to enhance this experience.</p>
+        <button id="accept-cookies">Accept</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
